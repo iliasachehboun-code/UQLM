@@ -41,7 +41,7 @@ async def main():
 
         llm = ChatMistralAI(model="mistral-small-latest", temperature=0)
 
-        bbuq = BlackBoxUQ(llm=llm)
+        bbuq = BlackBoxUQ(llm=llm)  
         results = await safe_generate_and_score(bbuq, prompts)
 
         df = results.to_df()
