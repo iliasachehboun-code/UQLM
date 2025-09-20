@@ -1,0 +1,15 @@
+# Ignorer les environnements virtuels
+venv/
+.venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configs locales et clés API
+*.env
+
+# Fichiers notebooks checkpoints
+.ipynb_checkpoints/
